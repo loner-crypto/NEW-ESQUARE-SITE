@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services Overview | Esquire Consultants</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#c1c7d1",
+                    "secondary-fixed": "#78fc9c",
+                    "on-secondary-fixed": "#00210b",
+                    "tertiary-fixed-dim": "#ffb781",
+                    "tertiary-container": "#894600",
+                    "outline": "#717781",
+                    "on-background": "#191c20",
+                    "surface-container-low": "#f2f3f9",
+                    "surface-variant": "#e1e2e8",
+                    "surface-container-highest": "#e1e2e8",
+                    "surface-container-high": "#e7e8ed",
+                    "on-secondary-container": "#007236",
+                    "on-tertiary-container": "#ffc295",
+                    "on-surface-variant": "#414750",
+                    "surface-tint": "#12629d",
+                    "whatsapp-green": "#25D366",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#006d33",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#2f1400",
+                    "on-primary-fixed-variant": "#00497a",
+                    "inverse-primary": "#9ccaff",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#2e3135",
+                    "on-primary-container": "#abd2ff",
+                    "inverse-on-surface": "#eff0f6",
+                    "background": "#f8f9ff",
+                    "on-tertiary-fixed-variant": "#703800",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#d0e4ff",
+                    "error": "#ba1a1a",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#9ccaff",
+                    "on-primary-fixed": "#001d35",
+                    "tertiary": "#663300",
+                    "surface-container": "#eceef3",
+                    "on-secondary-fixed-variant": "#005225",
+                    "secondary-container": "#75f999",
+                    "on-surface": "#191c20",
+                    "surface-dim": "#d8dadf",
+                    "secondary-fixed-dim": "#5adf82",
+                    "surface": "#f8f9ff",
+                    "primary-container": "#005b96",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffdcc4",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#f8f9ff",
+                    "primary": "#004370"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "section-mobile": "40px",
+                    "section-desktop": "80px",
+                    "container-max": "1280px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "display-lg-mobile": ["Inter"],
+                    "caption": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .ambient-shadow { box-shadow: 0 4px 20px -2px rgba(0, 91, 150, 0.08); }
+        .hover-lift:hover { transform: translateY(-4px); box-shadow: 0 12px 30px -4px rgba(0, 166, 81, 0.12); }
+        .glass-badge { backdrop-filter: blur(8px); background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(255, 255, 255, 0.3); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .service-card-icon { transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); }
+        .hover-lift:hover .service-card-icon { transform: scale(1.1) rotate(5deg); }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 flex justify-between items-center w-full px-base md:px-gutter max-w-container-max mx-auto bg-surface border-b border-outline-variant/30 shadow-sm h-20">
+<div class="flex items-center gap-4"><div class="flex items-center gap-4"><img alt="Esquire Consultants Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkidTCeivR6GuHOzaYYek8aY4lFJT7wYQxh06tiGB7S8j6uWGQ7mAU9dTvdH_QpYsDwqIc1wzVBDo1zuWsNRMs09vvpXmVoOdnInI8Y8dNngFKYSUsdxlt1bGDuhUe0F67IaCVPXD465Et72U0TGzzVOAvKGFReBEfiqbIJNTjvAlxIBXRe_EPaI_dUpfAv3iGEpu0CTivbY_b4Fb9AaOLYXT6Wui9LYrjjEMIJK8_mqA3upQJQerjtH1yyvSkUQvzWRPB4AKwIg"/><div class="hidden md:flex flex-col"><span class="font-headline-md text-headline-md font-bold text-primary leading-tight">Esquire Consultants</span><span class="text-[10px] uppercase tracking-tighter text-secondary font-bold">NITA Accredited Provider</span></div></div></div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="about us.html">About Us</a>
+<a class="font-label-md text-label-md text-primary border-b-2 border-primary font-bold pb-1" href="services.html">Services</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="training.html">Training</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="clients.html">Clients</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="team.html">Team</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex items-center px-6 py-2 bg-primary-container text-on-primary border border-transparent font-label-md text-label-md active:scale-95 transition-all">
+                Contact
+            </button>
+<button class="md:hidden p-2 text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative w-full h-[400px] overflow-hidden flex items-center">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full" data-alt="A group of professionally dressed African corporate executives having a strategic meeting in a modern, bright glass-walled boardroom overlooking a metropolitan skyline. The scene is bathed in natural daylight, reflecting a corporate blue and green professional atmosphere, conveying authority and high-level consultancy. The mood is collaborative and focused, with sharp suits and a clean, organized conference table." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAR6Y6qLHR5-TCRMu-im-Il3b9N5SM6Tr-w48v8J-vtPCTvgohxGTu6FGz972idaOUIA7F3DFmmG-P9L0em4sS8hJwJ-Izy55cNlZC_qmWbTTXINh4eeUnbFmYefXAlj9Ki_r7mgd-rxDb5R46SnA1k8n8wAn-noqtXeA7uH5cmd6qLoPGxqdyNPkey03XwvuMHwT3ogoH-0rmBpLsazvhZEq3zzF49f8kb20MDaJArvsGCTe1l3XY')"></div>
+<div class="absolute inset-0 bg-primary/40 backdrop-brightness-75"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter w-full">
+<div class="max-w-2xl text-white">
+<div class="glass-badge inline-flex items-center px-4 py-1 gap-2 mb-6 text-primary">
+<span class="material-symbols-outlined text-sm">verified</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">NITA Accredited Provider</span>
+</div>
+<h1 class="font-display-lg text-display-lg mb-4">The Quest to Make a Distinction</h1>
+<p class="font-body-lg text-body-lg opacity-90 border-l-4 border-secondary pl-6">
+                        Empowering organizations through innovative HR solutions, strategic leadership training, and research-driven consultancy.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Services Grid Section -->
+<section class="py-section-desktop px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Our Professional Services</h2>
+<div class="w-24 h-1 bg-secondary mx-auto"></div>
+<p class="mt-6 text-on-surface-variant max-w-2xl mx-auto font-body-md">Comprehensive consultancy and training programs designed to foster growth, efficiency, and organizational excellence.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+<!-- Training & Capacity Building -->
+<div class="bg-surface-container-lowest border border-outline-variant/10 p-8 rounded-xl ambient-shadow hover-lift transition-all duration-300 flex flex-col h-full">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6 service-card-icon"><img alt="Training Icon" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXabu9YOJ9bU7l9pYuRsVD2DplqrAMT2BKznBx7J0kE2Y-vEKsf7RJpr6zNsNTbEVUgZG_e1dEyhkep53lJ5drHz4Mdjr3_eG6ykTxwasvSkgZI-o_FWBZ-7B4ZANR2dIAa1-xTTziqhpE8Gs_U6W807RmJIWebTrOJr7KKZudcn3sCUL3i8gbWpF0yibjSxlpj4WS0NdP2qtka88Xy4b6VWV9R7yufoNBYSyHmoP_9S2WZ0LVx3Q" style="object-position: 0 0; transform: scale(2.5);"/></div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Training &amp; Capacity Building</h3>
+<p class="text-on-surface-variant font-body-md mb-6 flex-grow">NITA-accredited programs focused on skill enhancement, technical proficiency, and workforce development.</p>
+<a class="inline-flex items-center text-secondary font-label-md hover:underline" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Talent Search & Placement -->
+<div class="bg-surface-container-lowest border border-outline-variant/10 p-8 rounded-xl ambient-shadow hover-lift transition-all duration-300 flex flex-col h-full">
+<div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-6 service-card-icon"><img alt="Talent Search Icon" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXabu9YOJ9bU7l9pYuRsVD2DplqrAMT2BKznBx7J0kE2Y-vEKsf7RJpr6zNsNTbEVUgZG_e1dEyhkep53lJ5drHz4Mdjr3_eG6ykTxwasvSkgZI-o_FWBZ-7B4ZANR2dIAa1-xTTziqhpE8Gs_U6W807RmJIWebTrOJr7KKZudcn3sCUL3i8gbWpF0yibjSxlpj4WS0NdP2qtka88Xy4b6VWV9R7yufoNBYSyHmoP_9S2WZ0LVx3Q" style="object-position: -100% 0; transform: scale(2.5);"/></div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Talent Search &amp; Placement</h3>
+<p class="text-on-surface-variant font-body-md mb-6 flex-grow">Precision recruitment strategies to connect top-tier professionals with organizations that value excellence.</p>
+<a class="inline-flex items-center text-secondary font-label-md hover:underline" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- HR Advisory & Consultancy -->
+<div class="bg-surface-container-lowest border border-outline-variant/10 p-8 rounded-xl ambient-shadow hover-lift transition-all duration-300 flex flex-col h-full">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6 service-card-icon"><img alt="HR Advisory Icon" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXabu9YOJ9bU7l9pYuRsVD2DplqrAMT2BKznBx7J0kE2Y-vEKsf7RJpr6zNsNTbEVUgZG_e1dEyhkep53lJ5drHz4Mdjr3_eG6ykTxwasvSkgZI-o_FWBZ-7B4ZANR2dIAa1-xTTziqhpE8Gs_U6W807RmJIWebTrOJr7KKZudcn3sCUL3i8gbWpF0yibjSxlpj4WS0NdP2qtka88Xy4b6VWV9R7yufoNBYSyHmoP_9S2WZ0LVx3Q" style="object-position: -200% 0; transform: scale(2.5);"/></div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">HR Advisory &amp; Consultancy</h3>
+<p class="text-on-surface-variant font-body-md mb-6 flex-grow">Strategic advisory on policy development, compliance, and organizational restructuring for modern enterprises.</p>
+<a class="inline-flex items-center text-secondary font-label-md hover:underline" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Leadership & Governance -->
+<div class="bg-surface-container-lowest border border-outline-variant/10 p-8 rounded-xl ambient-shadow hover-lift transition-all duration-300 flex flex-col h-full">
+<div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-6 service-card-icon"><img alt="Leadership Icon" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXabu9YOJ9bU7l9pYuRsVD2DplqrAMT2BKznBx7J0kE2Y-vEKsf7RJpr6zNsNTbEVUgZG_e1dEyhkep53lJ5drHz4Mdjr3_eG6ykTxwasvSkgZI-o_FWBZ-7B4ZANR2dIAa1-xTTziqhpE8Gs_U6W807RmJIWebTrOJr7KKZudcn3sCUL3i8gbWpF0yibjSxlpj4WS0NdP2qtka88Xy4b6VWV9R7yufoNBYSyHmoP_9S2WZ0LVx3Q" style="object-position: -300% 0; transform: scale(2.5);"/></div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Leadership &amp; Governance</h3>
+<p class="text-on-surface-variant font-body-md mb-6 flex-grow">Equipping board members and executives with the tools for effective decision-making and ethical oversight.</p>
+<a class="inline-flex items-center text-secondary font-label-md hover:underline" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Surveys & Research -->
+<div class="bg-surface-container-lowest border border-outline-variant/10 p-8 rounded-xl ambient-shadow hover-lift transition-all duration-300 flex flex-col h-full">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6 service-card-icon"><img alt="Surveys Icon" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXabu9YOJ9bU7l9pYuRsVD2DplqrAMT2BKznBx7J0kE2Y-vEKsf7RJpr6zNsNTbEVUgZG_e1dEyhkep53lJ5drHz4Mdjr3_eG6ykTxwasvSkgZI-o_FWBZ-7B4ZANR2dIAa1-xTTziqhpE8Gs_U6W807RmJIWebTrOJr7KKZudcn3sCUL3i8gbWpF0yibjSxlpj4WS0NdP2qtka88Xy4b6VWV9R7yufoNBYSyHmoP_9S2WZ0LVx3Q" style="object-position: 0 -100%; transform: scale(2.5);"/></div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Surveys &amp; Research</h3>
+<p class="text-on-surface-variant font-body-md mb-6 flex-grow">Data-driven insights into employee engagement, market trends, and organizational climate surveys.</p>
+<a class="inline-flex items-center text-secondary font-label-md hover:underline" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Team Building -->
+<div class="bg-surface-container-lowest border border-outline-variant/10 p-8 rounded-xl ambient-shadow hover-lift transition-all duration-300 flex flex-col h-full">
+<div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-6 service-card-icon"><img alt="Team Building Icon" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXabu9YOJ9bU7l9pYuRsVD2DplqrAMT2BKznBx7J0kE2Y-vEKsf7RJpr6zNsNTbEVUgZG_e1dEyhkep53lJ5drHz4Mdjr3_eG6ykTxwasvSkgZI-o_FWBZ-7B4ZANR2dIAa1-xTTziqhpE8Gs_U6W807RmJIWebTrOJr7KKZudcn3sCUL3i8gbWpF0yibjSxlpj4WS0NdP2qtka88Xy4b6VWV9R7yufoNBYSyHmoP_9S2WZ0LVx3Q" style="object-position: -100% -100%; transform: scale(2.5);"/></div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Team Building</h3>
+<p class="text-on-surface-variant font-body-md mb-6 flex-grow">Dynamic activities and workshops designed to enhance synergy, communication, and collective performance.</p>
+<a class="inline-flex items-center text-secondary font-label-md hover:underline" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Career Advisory -->
+<div class="bg-surface-container-lowest border border-outline-variant/10 p-8 rounded-xl ambient-shadow hover-lift transition-all duration-300 flex flex-col h-full">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6 service-card-icon"><img alt="Career Advisory Icon" class="w-8 h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXabu9YOJ9bU7l9pYuRsVD2DplqrAMT2BKznBx7J0kE2Y-vEKsf7RJpr6zNsNTbEVUgZG_e1dEyhkep53lJ5drHz4Mdjr3_eG6ykTxwasvSkgZI-o_FWBZ-7B4ZANR2dIAa1-xTTziqhpE8Gs_U6W807RmJIWebTrOJr7KKZudcn3sCUL3i8gbWpF0yibjSxlpj4WS0NdP2qtka88Xy4b6VWV9R7yufoNBYSyHmoP_9S2WZ0LVx3Q" style="object-position: -200% -100%; transform: scale(2.5);"/></div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Career Advisory</h3>
+<p class="text-on-surface-variant font-body-md mb-6 flex-grow">Professional coaching and career pathing to help individuals unlock their full potential and navigate growth.</p>
+<a class="inline-flex items-center text-secondary font-label-md hover:underline" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Specialized Safety Training (Visual Anchor from prompt) -->
+<div class="bg-primary border border-outline-variant/10 p-8 rounded-xl shadow-lg hover-lift transition-all duration-300 flex flex-col h-full text-white overflow-hidden relative group">
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-white/10 rounded-full group-hover:scale-110 transition-transform duration-500"></div>
+<div class="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center mb-6 service-card-icon z-10"><img alt="Safety Icon" class="w-8 h-8 object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXabu9YOJ9bU7l9pYuRsVD2DplqrAMT2BKznBx7J0kE2Y-vEKsf7RJpr6zNsNTbEVUgZG_e1dEyhkep53lJ5drHz4Mdjr3_eG6ykTxwasvSkgZI-o_FWBZ-7B4ZANR2dIAa1-xTTziqhpE8Gs_U6W807RmJIWebTrOJr7KKZudcn3sCUL3i8gbWpF0yibjSxlpj4WS0NdP2qtka88Xy4b6VWV9R7yufoNBYSyHmoP_9S2WZ0LVx3Q" style="object-position: -100% -200%; transform: scale(2.5);"/></div>
+<h3 class="font-headline-md text-headline-md mb-3 z-10">OHS &amp; Safety Compliance</h3>
+<p class="text-white/80 font-body-md mb-6 flex-grow z-10">Specialized NITA-accredited courses in Fire Safety, First Aid, and Occupational Health for a safer workplace.</p>
+<a class="inline-flex items-center text-secondary-fixed font-label-md hover:brightness-110 z-10" href="#">
+                        View Safety Catalog <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Call to Action Section -->
+<section class="bg-surface-container-high py-section-desktop">
+<div class="max-w-container-max mx-auto px-gutter text-center">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Ready to make a distinction?</h2>
+<p class="text-on-surface-variant mb-10 max-w-xl mx-auto font-body-lg">Partner with Esquire Consultants to drive your organizational success through expert guidance and specialized training.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="px-8 py-4 bg-primary text-white font-label-md active:scale-95 transition-transform">Request a Consultation</button>
+<button class="px-8 py-4 bg-secondary text-white font-label-md active:scale-95 transition-transform">View Training Calendar</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-on-background w-full py-section-desktop px-gutter max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-base">
+<div class="col-span-1 md:col-span-1">
+<span class="font-headline-lg text-headline-lg font-black text-surface">Esquire Consultants</span>
+<p class="mt-4 text-surface-variant font-body-md">Providing professional excellence and regulatory compliance in HR and Training.</p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-secondary-fixed font-label-md mb-2">Our Services</h4>
+<a class="text-surface-variant hover:text-secondary-fixed transition-colors font-body-md" href="#">Training &amp; Capacity Building</a>
+<a class="text-surface-variant hover:text-secondary-fixed transition-colors font-body-md" href="#">HR Advisory</a>
+<a class="text-surface-variant hover:text-secondary-fixed transition-colors font-body-md" href="#">Leadership &amp; Governance</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-secondary-fixed font-label-md mb-2">Contact Us</h4>
+<span class="text-surface-variant font-body-md">P.O. Box 76883-00620</span>
+<span class="text-surface-variant font-body-md">Oil Libya Plaza Muthaiga, Nairobi</span>
+<a class="text-surface-variant hover:text-secondary-fixed transition-colors font-body-md" href="#">Privacy Policy</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-secondary-fixed font-label-md mb-2">Newsletter</h4>
+<div class="flex">
+<input class="bg-surface-variant/10 border-outline-variant text-white px-4 py-2 w-full focus:ring-1 focus:ring-secondary" placeholder="Your email" type="email"/>
+<button class="bg-secondary px-4 py-2 text-white"><span class="material-symbols-outlined">send</span></button>
+</div>
+<p class="text-surface-variant text-caption mt-6">© 2026 Esquire Consultants. All Rights Reserved. NITA Accredited Provider.</p>
+</div>
+</footer>
+<!-- WhatsApp Floating Button -->
+<a class="fixed bottom-8 right-8 w-14 h-14 bg-whatsapp-green text-white rounded-full shadow-lg flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-[60]" href="#">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+<path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.417-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.305 1.652zm6.599-3.835c1.406.836 2.946 1.278 4.524 1.278h.005c5.454 0 9.893-4.439 9.895-9.895.001-2.641-1.03-5.124-2.903-6.999-1.872-1.873-4.355-2.903-6.992-2.904-5.454 0-9.893 4.439-9.895 9.896-.001 1.742.457 3.441 1.326 4.928l-.107.171-1.007 3.675 3.769-.988.18.108zm11.423-7.532c-.301-.151-1.784-.88-2.057-.98-.273-.099-.473-.148-.673.151-.2.299-.773.98-.948 1.179-.175.199-.349.224-.65.074-.3-.151-1.268-.468-2.417-1.493-.894-.798-1.498-1.783-1.674-2.083-.175-.3-.018-.462.132-.611.135-.133.301-.349.451-.523.151-.174.2-.299.3-.499.099-.2.05-.374-.025-.523-.075-.15-2.057-.98-1.784-.15-.473-.099-.673.2-.673.499 0 .2.3.979.449 1.179 1.448 1.897 3.269 2.855 5.513 3.556 2.244.701 2.244.468 2.644.435.4-.033 1.284-.524 1.464-1.033.181-.508.181-.945.126-1.033-.05-.088-.225-.133-.526-.284z"></path>
+</svg>
+</a>
+<script>
+        // Micro-interactions and effects
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.hover-lift');
+            
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', () => {
+                    // Potential additional logic for interactions
+                });
+            });
+
+            // Smooth header hide/show on scroll
+            let lastScroll = 0;
+            const header = document.querySelector('header');
+            window.addEventListener('scroll', () => {
+                const currentScroll = window.pageYOffset;
+                if (currentScroll <= 0) {
+                    header.classList.remove('shadow-lg');
+                } else {
+                    header.classList.add('shadow-lg');
+                }
+                lastScroll = currentScroll;
+            });
+        });
+    </script>
+</body></html>

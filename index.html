@@ -1,0 +1,370 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Esquire Consultants | Professional Excellence &amp; Training</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#c1c7d1",
+                        "secondary-fixed": "#78fc9c",
+                        "on-secondary-fixed": "#00210b",
+                        "tertiary-fixed-dim": "#ffb781",
+                        "tertiary-container": "#894600",
+                        "outline": "#717781",
+                        "on-background": "#191c20",
+                        "surface-container-low": "#f2f3f9",
+                        "surface-variant": "#e1e2e8",
+                        "surface-container-highest": "#e1e2e8",
+                        "surface-container-high": "#e7e8ed",
+                        "on-secondary-container": "#007236",
+                        "on-tertiary-container": "#ffc295",
+                        "on-surface-variant": "#414750",
+                        "surface-tint": "#12629d",
+                        "whatsapp-green": "#25D366",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#006d33",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#2f1400",
+                        "on-primary-fixed-variant": "#00497a",
+                        "inverse-primary": "#9ccaff",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#2e3135",
+                        "on-primary-container": "#abd2ff",
+                        "inverse-on-surface": "#eff0f6",
+                        "background": "#f8f9ff",
+                        "on-tertiary-fixed-variant": "#703800",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#d0e4ff",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#9ccaff",
+                        "on-primary-fixed": "#001d35",
+                        "tertiary": "#663300",
+                        "surface-container": "#eceef3",
+                        "on-secondary-fixed-variant": "#005225",
+                        "secondary-container": "#75f999",
+                        "on-surface": "#191c20",
+                        "surface-dim": "#d8dadf",
+                        "secondary-fixed-dim": "#5adf82",
+                        "surface": "#f8f9ff",
+                        "primary-container": "#005b96",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdcc4",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#f8f9ff",
+                        "primary": "#004370"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "section-mobile": "40px",
+                        "section-desktop": "80px",
+                        "container-max": "1280px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "caption": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hover-lift {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0, 166, 81, 0.12);
+        }
+        .ambient-shadow {
+            box-shadow: 0 4px 12px rgba(0, 91, 150, 0.08);
+        }
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .marquee-track {
+            display: flex;
+            width: calc(250px * 10);
+            animation: scroll 30s linear infinite;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(calc(-250px * 5)); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Header / Navigation -->
+<header class="sticky top-0 z-50 flex justify-between items-center w-full px-base md:px-gutter max-w-container-max mx-auto bg-surface dark:bg-on-background border-b border-outline-variant/30 shadow-sm">
+<div class="flex items-center gap-4 py-4"><div class="flex items-center gap-4"><img alt="Esquire Consultants Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkidTCeivR6GuHOzaYYek8aY4lFJT7wYQxh06tiGB7S8j6uWGQ7mAU9dTvdH_QpYsDwqIc1wzVBDo1zuWsNRMs09vvpXmVoOdnInI8Y8dNngFKYSUsdxlt1bGDuhUe0F67IaCVPXD465Et72U0TGzzVOAvKGFReBEfiqbIJNTjvAlxIBXRe_EPaI_dUpfAv3iGEpu0CTivbY_b4Fb9AaOLYXT6Wui9LYrjjEMIJK8_mqA3upQJQerjtH1yyvSkUQvzWRPB4AKwIg"><div class="hidden md:flex flex-col"><span class="font-headline-md text-headline-md font-bold text-primary leading-tight">Esquire Consultants</span><span class="text-[10px] uppercase tracking-tighter text-secondary font-bold">NITA Accredited Provider</span></div></div></div>
+<nav class="hidden md:flex items-center gap-8 font-label-md text-label-md">
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary font-bold pb-1 transition-colors duration-200" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="about us.html">About Us</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="services.html">Services</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="training.html">Training</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="clients.html">Clients</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="team.html">Team</a>
+</nav>
+<div class="flex items-center gap-base">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-md hover:opacity-90 active:scale-95 transition-all">Contact</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[80vh] min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center brightness-50" data-alt="A cinematic, high-angle architectural shot of the modern Muthaiga Square building in Nairobi during the golden hour. The sky glows with a warm orange and purple sunset, while the sleek glass and steel structure reflects the corporate prestige of the Kenyan capital. Elegant professionals in tailored suits are seen entering the brightly lit lobby, creating an atmosphere of authoritative professional excellence and growth." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhrLPHryigs8sVA6CoSlP8DULPyaZoLaP8LcNuR9UQKvI5tC7XQN35vcJb7HU--B7MJzNC0hG2umcXc5J-_XEAappqZRBwR3FCEBZMzRhzf-gTYsIbE2OLwElSrDALurizWGZQRvk3JN4IzZP3_TN9d7ZhIu13hDbhD084XMWKHhkBas7wupNdTa0knoRyDr6k19Gj1fcBcCAgl-ajHu9cgCevYkT7xAkiF8ZGHpt5icHY18gSME8')"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter w-full fade-in-up">
+<div class="max-w-2xl text-white">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md border border-white/20 rounded mb-6">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md tracking-widest uppercase">NITA Accredited Provider</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 leading-tight">The Quest to Make a <span class="text-secondary-fixed">Distinction.</span></h1>
+<p class="font-body-lg text-body-lg mb-8 text-surface-variant">Empowering Kenyan institutions through authoritative HR advisory, strategic leadership governance, and world-class capacity building.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded font-label-md text-lg active:scale-95 transition-transform">Book a Consultation</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded font-label-md text-lg hover:bg-white/20 transition-all">Our Training Programs</button>
+</div>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-base left-1/2 -translate-x-1/2 text-white/50 animate-bounce">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</section>
+<!-- Accreditation Badge Section -->
+<section class="py-section-mobile md:py-12 bg-surface-container">
+<div class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row items-center justify-between gap-base">
+<div class="flex items-center gap-6">
+<div class="w-20 h-20 bg-white rounded-full flex items-center justify-center ambient-shadow p-2">
+<img class="w-full h-full object-contain" data-alt="A professional circular emblem representing the National Industrial Training Authority of Kenya, featuring a distinctive blue gear icon with the golden outline of the map of Kenya in the center. The surrounding text is clear and authoritative in corporate blue, symbolizing regulatory compliance and high-quality industrial standards." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1SCTiU05Cv4a3kcNc-5CII6w4CdO6XJVeItbApi6PZ-d8IUKELolnA71fxASbWKpcKFXiupc_0Eit33L-lJOE1mQjdc4aUMpRjBAJRg5ws3YuCoHXCo3x99qPT59WYh4d2dM6fE6RutmrZo8kTgsEHWkxoOmHtTI2rBPXQxsu895apBCJnpkhHKxZpgYLuf5Sjyl4Nf_RxGVWYtKojfXEOSkczlY6bVSUdmpoG9ntQpMOZHQdt-A">
+</div>
+<div>
+<h4 class="font-headline-md text-primary">NITA Accredited</h4>
+<p class="text-on-surface-variant">Official Training Provider: Ref NITA/TRN/801</p>
+</div>
+</div>
+<div class="h-px w-full md:w-px md:h-12 bg-outline-variant/30 hidden md:block"></div>
+<div class="flex gap-12 text-center md:text-left">
+<div>
+<div class="font-headline-lg text-primary">15+</div>
+<div class="font-label-md text-on-surface-variant uppercase">Years Experience</div>
+</div>
+<div>
+<div class="font-headline-lg text-primary">500+</div>
+<div class="font-label-md text-on-surface-variant uppercase">Corporate Clients</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Who We Are / Intro -->
+<section class="py-section-desktop max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-square rounded-xl overflow-hidden ambient-shadow">
+<img class="w-full h-full object-cover" data-alt="A candid, high-quality corporate photograph of a diverse team of Kenyan professionals engaged in a high-level strategy meeting. They are in a modern, brightly lit conference room with floor-to-ceiling windows showing the Nairobi skyline. The atmosphere is collaborative and serious, with people gesturing towards a digital presentation, embodying the brand's dependability and corporate excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeDxAbwDujs-GYhAbeYFNFNm5dGy_JxEALYEsNERC8HNkTfMB5x79XC2zENN35KA346QPA81p9DdxScWAANNpPmfU2C4pPvoCwdfAtyLMOKvR6yzyvwnxQSrsAcG2AihGs1BLwGRcjriF0-wmcNs-wGt85L_XDeDWYh11J8ytMoxCETbEo1alLzW0MnsRkry12Fk68oISbMjzJa5lk0cwFSLvQxWRoljHs5PsLzrgDax-EDrwbRRY">
+</div>
+<div class="absolute -bottom-8 -right-8 bg-primary p-8 rounded-xl text-white hidden lg:block ambient-shadow max-w-[240px]">
+<span class="material-symbols-outlined text-4xl mb-4">format_quote</span>
+<p class="font-body-md italic mb-4">"Our mission is to cultivate leadership that transforms organizations."</p>
+<p class="font-label-md font-bold">— Managing Director</p>
+</div>
+</div>
+<div>
+<span class="text-secondary font-label-md uppercase tracking-widest mb-4 block">Our Philosophy</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-lg mb-6 text-on-background">Committed to Excellence in Corporate Consultancy</h2>
+<p class="text-on-surface-variant font-body-lg mb-6">Esquire Consultants is a premier boutique consultancy firm headquartered in Nairobi. We specialize in bridging the gap between current organizational performance and future potential through rigorous training and strategic HR solutions.</p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<span class="font-body-md text-on-surface-variant">Accredited by the National Industrial Training Authority (NITA).</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<span class="font-body-md text-on-surface-variant">Data-driven HR Advisory and Performance Management.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<span class="font-body-md text-on-surface-variant">Bespoke Leadership &amp; Governance Frameworks.</span>
+</li>
+</ul>
+<button class="border-2 border-primary text-primary px-8 py-3 rounded font-label-md hover:bg-primary hover:text-white transition-all">Learn More About Us</button>
+</div>
+</section>
+<!-- Core Services -->
+<section class="py-section-desktop bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<span class="text-secondary font-label-md uppercase tracking-widest mb-4 block">Our Expertise</span>
+<h2 class="font-headline-lg text-primary">Comprehensive Business Solutions</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-base">
+<!-- Service Card 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/10 hover-lift ambient-shadow flex flex-col items-start h-full">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl">model_training</span>
+</div>
+<h3 class="font-headline-md mb-4">Training &amp; Capacity Building</h3>
+<p class="text-on-surface-variant mb-8 flex-grow">Certified technical and soft-skill programs designed to enhance workforce productivity and regulatory compliance.</p>
+<a class="text-primary font-label-md flex items-center gap-2 hover:gap-4 transition-all" href="#">Explore Programs <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/10 hover-lift ambient-shadow flex flex-col items-start h-full">
+<div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center text-secondary mb-6">
+<span class="material-symbols-outlined text-3xl">groups</span>
+</div>
+<h3 class="font-headline-md mb-4">HR Advisory</h3>
+<p class="text-on-surface-variant mb-8 flex-grow">Strategic human resource management, from recruitment and payroll to industrial relations and talent retention.</p>
+<a class="text-secondary font-label-md flex items-center gap-2 hover:gap-4 transition-all" href="#">HR Consulting <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/10 hover-lift ambient-shadow flex flex-col items-start h-full">
+<div class="w-14 h-14 bg-tertiary-container/10 rounded-lg flex items-center justify-center text-tertiary mb-6">
+<span class="material-symbols-outlined text-3xl">account_balance</span>
+</div>
+<h3 class="font-headline-md mb-4">Leadership &amp; Governance</h3>
+<p class="text-on-surface-variant mb-8 flex-grow">Strengthening board effectiveness and executive leadership through structured governance audits and training.</p>
+<a class="text-tertiary font-label-md flex items-center gap-2 hover:gap-4 transition-all" href="#">View Governance <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Client Logo Marquee -->
+<section class="py-section-desktop overflow-hidden bg-white">
+<div class="max-w-container-max mx-auto px-gutter mb-12 flex justify-between items-end">
+<div>
+<span class="text-secondary font-label-md uppercase tracking-widest mb-4 block">Proven Track Record</span>
+<h2 class="font-headline-lg text-primary">Trusted by Industry Leaders</h2>
+</div>
+<div class="hidden md:block">
+<p class="text-on-surface-variant max-w-sm text-right">Partnering with Kenya's top organizations across banking, manufacturing, and government sectors.</p>
+</div>
+</div>
+<div class="relative w-full overflow-hidden h-32 flex items-center">
+<div class="marquee-track space-x-12 px-12">
+<img alt="Client Logos" class="h-20 object-contain grayscale hover:grayscale-0 transition-all opacity-70 hover:opacity-100" src="https://lh3.googleusercontent.com/aida/AP1WRLtve_lxPacEXpTu9ROfJIC7LWUJdj8s2G0b4h4Zsc7bkcYPob8bmrCTTdz5WiPH6F9bgXmu8wNBnm8ukF8ehoUYX5fFnw0Za31Uk7egQwY2fG_JFGPyQ35Fh0NsPaplsC9wEHPB9vOyU-DNCsOwCoVfH-tRwpK4Qt-s_whbPzE4VFCd92rSTOrYS-ly0V2PypAYfb9cquN7CQFR5--4JxmqC61VGyX60CWDrCkWDrMf2JKJwH2ZlGHmpg">
+<img alt="Client Logos" class="h-20 object-contain grayscale hover:grayscale-0 transition-all opacity-70 hover:opacity-100" src="https://lh3.googleusercontent.com/aida/AP1WRLtve_lxPacEXpTu9ROfJIC7LWUJdj8s2G0b4h4Zsc7bkcYPob8bmrCTTdz5WiPH6F9bgXmu8wNBnm8ukF8ehoUYX5fFnw0Za31Uk7egQwY2fG_JFGPyQ35Fh0NsPaplsC9wEHPB9vOyU-DNCsOwCoVfH-tRwpK4Qt-s_whbPzE4VFCd92rSTOrYS-ly0V2PypAYfb9cquN7CQFR5--4JxmqC61VGyX60CWDrCkWDrMf2JKJwH2ZlGHmpg">
+<img alt="Client Logos" class="h-20 object-contain grayscale hover:grayscale-0 transition-all opacity-70 hover:opacity-100" src="https://lh3.googleusercontent.com/aida/AP1WRLtve_lxPacEXpTu9ROfJIC7LWUJdj8s2G0b4h4Zsc7bkcYPob8bmrCTTdz5WiPH6F9bgXmu8wNBnm8ukF8ehoUYX5fFnw0Za31Uk7egQwY2fG_JFGPyQ35Fh0NsPaplsC9wEHPB9vOyU-DNCsOwCoVfH-tRwpK4Qt-s_whbPzE4VFCd92rSTOrYS-ly0V2PypAYfb9cquN7CQFR5--4JxmqC61VGyX60CWDrCkWDrMf2JKJwH2ZlGHmpg">
+<img alt="Client Logos" class="h-20 object-contain grayscale hover:grayscale-0 transition-all opacity-70 hover:opacity-100" src="https://lh3.googleusercontent.com/aida/AP1WRLtve_lxPacEXpTu9ROfJIC7LWUJdj8s2G0b4h4Zsc7bkcYPob8bmrCTTdz5WiPH6F9bgXmu8wNBnm8ukF8ehoUYX5fFnw0Za31Uk7egQwY2fG_JFGPyQ35Fh0NsPaplsC9wEHPB9vOyU-DNCsOwCoVfH-tRwpK4Qt-s_whbPzE4VFCd92rSTOrYS-ly0V2PypAYfb9cquN7CQFR5--4JxmqC61VGyX60CWDrCkWDrMf2JKJwH2ZlGHmpg">
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-desktop relative overflow-hidden">
+<div class="absolute inset-0 bg-primary-container">
+
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter text-center">
+<h2 class="font-display-lg text-white mb-6">Ready to Elevate Your Organization?</h2>
+<p class="text-on-primary-container font-body-lg mb-10 max-w-2xl mx-auto">Join the ranks of high-performing Kenyan companies that prioritize talent development and strategic excellence.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-base">
+<button class="bg-secondary text-on-secondary px-10 py-5 rounded font-label-md text-lg hover:shadow-lg transition-all active:scale-95">Request a Consultation</button>
+<button class="bg-white/10 border border-white/30 text-white px-10 py-5 rounded font-label-md text-lg backdrop-blur-sm hover:bg-white/20 transition-all">Download Company Profile</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-desktop px-gutter max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-base bg-on-background dark:bg-surface-container-lowest text-surface-variant">
+<div class="col-span-1 md:col-span-1">
+<h3 class="font-headline-lg text-headline-lg font-black text-surface dark:text-primary mb-6">Esquire Consultants</h3>
+<p class="text-on-surface-variant font-body-md mb-6 leading-relaxed">The Quest to Make a Distinction. Leading HR and Training consultancy in East Africa.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-surface-variant/20 flex items-center justify-center hover:bg-secondary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">face_nod</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-surface-variant/20 flex items-center justify-center hover:bg-secondary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-md uppercase tracking-widest text-white mb-6">Office Location</h4>
+<ul class="space-y-4">
+<li class="text-surface-variant">P.O. Box 76883-00620</li>
+<li class="text-surface-variant">Oil Libya Plaza Muthaiga, Nairobi</li>
+<li class="text-secondary-fixed">info@esquireconsultants.com</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md uppercase tracking-widest text-white mb-6">Expertise</h4>
+<ul class="space-y-4">
+<li class=""><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Training &amp; Capacity Building</a></li>
+<li class=""><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">HR Advisory</a></li>
+<li class=""><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Leadership &amp; Governance</a></li>
+<li class=""><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Governance Audits</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md uppercase tracking-widest text-white mb-6">Resources</h4>
+<ul class="space-y-4">
+<li class=""><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Careers</a></li>
+<li class=""><a class="text-surface-variant hover:text-secondary-fixed transition-colors" href="#">Contact Support</a></li>
+</ul>
+</div>
+<div class="col-span-1 md:col-span-4 pt-12 mt-12 border-t border-surface-variant/10 text-center">
+<p class="font-caption text-surface-variant/50">© 2026 Esquire Consultants. All Rights Reserved. NITA Accredited Provider.</p>
+</div>
+</footer>
+<!-- WhatsApp Floating Button -->
+<a class="fixed bottom-gutter right-gutter w-16 h-16 bg-whatsapp-green text-white rounded-full flex items-center justify-center shadow-lg z-[60] hover:scale-110 active:scale-95 transition-all" href="https://wa.me/254700000000" target="_blank">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+<script>
+        // Micro-interaction for smooth transitions
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+
+
+
+</body></html>
